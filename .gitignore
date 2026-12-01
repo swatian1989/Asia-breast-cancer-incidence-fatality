@@ -1,0 +1,23 @@
+# Code-only repository: no raw data, processed data, results, manuscript or protocol files
+1_Data_raw/
+2_Data_processed/
+4_Results/
+5_Manuscript/
+6_Supplementary/
+7_Target_Journals/
+Study_Guidelines_FOR_APPROVAL.*
+README.txt
+*.docx
+*.xlsx
+*.pdf
+*.zip
+*.gz
+*.rds
+*.csv
+*.tiff
+*.png
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+~$*
